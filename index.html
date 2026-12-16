@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>부동산 취업 준비 기록</title>
-<meta name="claude:search" content="부동산 분양 업계 취업 준비 방법을 한 대학생의 실제 여정으로 정리한 반응형 포트폴리오 웹페이지. 조감도 사진 위 큰 제목, 다섯 단계 여정, 업계 지도, 현장 작업물 갤러리, 준비 방법 5가지, 진행률이 저장되는 체크리스트, 나의 원칙을 담았다.">
+<meta name="claude:search" content="부동산 분양 업계 취업 준비 방법을 한 대학생의 실제 여정으로 정리한 반응형 포트폴리오 웹페이지. 견본주택 사진과 큰 제목, 다섯 단계 여정, 업계 지도, 현장 작업물 갤러리, 준비 방법 5가지, 진행률이 저장되는 체크리스트, 나의 원칙을 담았다.">
 <meta name="description" content="경영학과 재학 중 분양대행사에서 일하며 해 본 부동산 업계 취업 준비 방법.">
 <meta property="og:title" content="부동산 취업 준비 기록">
 <meta property="og:description" content="경영학과 재학 중 분양대행사에서 일하며 해 본 부동산 업계 취업 준비 방법.">
-<meta property="og:image" content="img/hero.jpg">
+<meta property="og:image" content="img/nph-mh.jpg">
 <meta name="theme-color" content="#0e1012">
-<link rel="preload" as="image" href="img/hero.jpg">
+<link rel="preload" as="image" href="img/nph-mh.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{color-scheme:light dark;
@@ -58,23 +58,26 @@ a{color:inherit}
 }
 
 /* hero */
-.hero{position:relative;min-height:max(620px,100svh);display:flex;align-items:flex-end;color:#fff;background:var(--dark);overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.04);animation:zoom 14s ease-out forwards}
-@keyframes zoom{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,14,.6) 0%,rgba(8,10,14,0) 22%,rgba(8,10,14,0) 38%,rgba(8,10,14,.9) 100%),linear-gradient(90deg,rgba(8,10,14,.78) 0%,rgba(8,10,14,.45) 55%,rgba(8,10,14,.15) 100%)}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(40px,7vw,88px)}
-.hero .who{font-size:15px;font-weight:550;color:rgba(255,255,255,.8);margin-bottom:20px;display:flex;flex-wrap:wrap;gap:6px 14px}
+.hero{background:var(--dark);color:#fff;padding:calc(64px + env(safe-area-inset-top)) var(--gut) clamp(28px,4vw,56px)}
+.hero .grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:end;min-height:min(860px,calc(100svh - 64px - clamp(28px,4vw,56px)))}
+.hero .txt{padding-block:clamp(24px,4vw,48px) 0}
+.hero figure{margin:0;position:relative;height:100%;min-height:520px;border-radius:18px;overflow:hidden;background:#1a1d22;align-self:stretch;margin-top:clamp(12px,2vw,24px)}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero figcaption{position:absolute;left:14px;bottom:14px;font-size:13px;font-weight:550;color:#fff;background:rgba(10,12,16,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:6px 12px;border-radius:999px}
+.hero .who{font-size:15px;font-weight:550;color:rgba(255,255,255,.7);margin-bottom:22px;display:flex;flex-wrap:wrap;gap:6px 14px}
 .hero .who span+span::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:currentColor;vertical-align:middle;margin-right:14px}
-.hero h1{font-size:clamp(38px,7vw,88px);font-weight:800;letter-spacing:-.04em;line-height:1.1;max-width:14ch}
-.hero h1 em{font-style:normal;color:rgba(255,255,255,.66)}
-.hero h1,.hero .row p{text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.hero .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px;margin-top:clamp(28px,4vw,48px);padding-top:28px;border-top:1px solid rgba(255,255,255,.22)}
-.hero .row p{max-width:44ch;color:rgba(255,255,255,.82);font-size:clamp(15.5px,1.3vw,17.5px)}
-.stats{display:flex;gap:clamp(24px,4vw,56px)}
-.stats b{display:block;font-size:clamp(28px,3.4vw,42px);font-weight:750;letter-spacing:-.04em;line-height:1}
-.stats small{font-size:13.5px;color:rgba(255,255,255,.7);white-space:nowrap}
-@media(max-width:600px){.hero .who{flex-direction:column;gap:2px}.hero .who span+span::before{display:none}.stats{width:100%;justify-content:space-between}}
-.cap{position:absolute;right:var(--gut);top:calc(84px + env(safe-area-inset-top));z-index:1;font-size:13px;color:rgba(255,255,255,.7)}
+.hero h1{font-size:clamp(38px,5.6vw,76px);font-weight:800;letter-spacing:-.04em;line-height:1.12}
+.hero h1 em{font-style:normal;color:#8ea3ff}
+.hero .lead{margin-top:24px;max-width:40ch;color:rgba(255,255,255,.75);font-size:clamp(15.5px,1.25vw,17.5px)}
+.stats{display:flex;gap:clamp(24px,4vw,48px);margin-top:clamp(32px,4vw,56px);padding-top:24px;border-top:1px solid rgba(255,255,255,.16)}
+.stats b{display:block;font-size:clamp(28px,3vw,40px);font-weight:750;letter-spacing:-.04em;line-height:1}
+.stats small{font-size:13.5px;color:rgba(255,255,255,.6);white-space:nowrap}
+@media(max-width:860px){
+ .hero .grid{grid-template-columns:minmax(0,1fr);min-height:0;gap:8px}
+ .hero figure{order:-1;min-height:0;height:min(58svh,480px);margin-top:12px}
+ .hero .txt{padding-top:20px}
+}
+@media(max-width:600px){.hero .who{flex-direction:column;gap:2px}.hero .who span+span::before{display:none}.stats{justify-content:space-between}}
 
 /* intro */
 .intro{max-width:860px}
@@ -206,7 +209,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 .no-js .rv{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img{animation:none;transform:none}.rv{opacity:1;transform:none;transition:none}.mc .ph img,.meter .tr i{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.mc .ph img,.meter .tr i{transition:none}}
 </style>
 </head>
 <body class="no-js">
@@ -222,19 +225,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </header>
 
 <section class="hero" id="top">
- <img src="img/hero.jpg" alt="남판교 더힐 단지 조감도" width="1920" height="1080" fetchpriority="high">
- <span class="cap">남판교 더힐 조감도 · 현재 근무 현장</span>
- <div class="wrap">
-  <p class="who"><span>강원대학교 경영학과 재학</span><span>분양대행사 CLK 현장 실무</span></p>
-  <h1>부동산 업계 취업 준비,<br><em>제가 해&nbsp;본 방법</em></h1>
-  <div class="row">
-   <p>경영학과에 다니면서 분양대행사에서 일하며 해 본 취업 준비를 정리했습니다. 실제로 거친 순서와, 해 보니 도움이 된 방법 위주입니다.</p>
+ <div class="grid">
+  <div class="txt">
+   <p class="who"><span>강원대학교 경영학과 재학</span><span>분양대행사 CLK 현장 실무</span></p>
+   <h1>부동산 업계 취업 준비,<br><em>제가 해&nbsp;본 방법</em></h1>
+   <p class="lead">경영학과에 다니면서 분양대행사에서 일하며 해 본 취업 준비를 정리했습니다. 실제로 거친 순서와, 해 보니 도움이 된 방법 위주입니다.</p>
    <div class="stats">
     <div><b>2곳</b><small>분양 현장</small></div>
     <div><b>5단계</b><small>준비 과정</small></div>
     <div><b>3개</b><small>배포한 웹 서비스</small></div>
    </div>
   </div>
+  <figure><img src="img/nph-mh.jpg" alt="남판교 더힐 견본주택 외관" width="1000" height="1340" fetchpriority="high"><figcaption>남판교 더힐 견본주택 · 현재 근무 현장</figcaption></figure>
  </div>
 </section>
 
