@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부동산 취업 준비 기록</title>
+<meta name="claude:search" content="부동산 분양 업계 취업 준비 방법을 한 대학생의 실제 여정으로 정리한 웹페이지. 다섯 단계 타임라인, 업계 지도, 준비 방법 다섯 가지, 진행률이 저장되는 체크리스트, 나의 원칙을 담았다. 견본주택과 아파트 단지, 타워크레인 일러스트의 포트폴리오형 과제 페이지.">
+<meta name="description" content="미분양을 본 날부터, 분양을 설계하는 사람으로. 분양 현장 안에서 준비한 부동산 업계 취업 준비 방법.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15171c,#ecebe6);--mute:light-dark(#555a64,#a4a8b0);
+--con:light-dark(#ecebe6,#1d2025);--line:light-dark(#d6d4cc,#30343b);
+--blue:light-dark(#1f4fd1,#2a56c9);--acc:#ffd400;
+--sky1:light-dark(#8fb8e6,#0f1a30);--sky2:light-dark(#e7f0fa,#2b3b5a);
+--far:light-dark(#c4d3e4,#24304a);--mid:light-dark(#f4f3ef,#323846);--midS:light-dark(#d9d8d1,#262b36);
+--win:light-dark(#9db3cc,#ffd75a);--gnd:light-dark(#d9d8d1,#1a1d23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-bottom:10px}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.lead{color:var(--mute);font-size:17px;max-width:62ch}
+mark{background:var(--acc);color:#111;padding:0 .2em}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px)}
+nav a{flex:none;text-decoration:none;font-size:15px;font-weight:600;padding:10px 12px;border-radius:8px;color:var(--mute)}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--con)}
+.scroll{overflow-x:auto;scrollbar-width:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero .who{font-weight:700;color:var(--blue);margin-bottom:14px}
+.hero h1 span{display:block}
+.hero .lead{margin-top:18px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.facts div{background:var(--bg);padding:14px}
+.facts b{display:block;font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:800}
+.facts small{color:var(--mute);font-size:13.5px}
+.art svg{width:100%;height:auto;display:block;border-radius:6px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.art{order:-1}}
+
+/* journey */
+.con{background:var(--con)}
+.steps{display:grid;gap:0;margin-top:30px;border-left:3px solid var(--ink);margin-left:8px}
+.step{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:20px;padding:22px 0 22px 26px;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.step::before{content:"";position:absolute;left:-11px;top:28px;width:19px;height:19px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+.step.now::before{background:var(--acc)}
+.step .when{font-weight:800;font-size:15px}
+.step .when small{display:block;font-weight:500;color:var(--mute)}
+.step p{color:var(--mute);margin-top:6px}
+.how{background:var(--bg);border:1px solid var(--line);padding:14px 16px;border-radius:6px}
+.how em{font-style:normal;font-size:13.5px;font-weight:700;color:var(--blue);display:block;margin-bottom:4px}
+.how p{color:var(--ink);margin:0}
+@media(max-width:820px){.step{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+/* map */
+.blue{background:var(--blue);color:#fff}
+.blue .lead{color:#dfe6fb}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:30px}
+.role{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px;position:relative}
+.role .st{font-size:13.5px;color:#dfe6fb;font-weight:600}
+.role h3{font-size:20px}
+.role p{font-size:15px;color:#eef1fb}
+.role dl{margin:auto 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.25);font-size:14px}
+.role dt{color:#c9d4f7;font-size:13.5px}
+.role dd{margin:0 0 6px}
+.role.me{background:var(--acc);color:#111;border-color:var(--acc)}
+.role.me .st,.role.me p,.role.me dt{color:#333}
+.role.me dl{border-color:rgba(0,0,0,.2)}
+.tag{display:inline-block;align-self:flex-start;background:#111;color:var(--acc);font-size:13px;font-weight:700;padding:2px 8px;border-radius:4px}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.flow{grid-template-columns:minmax(0,1fr)}}
+
+/* methods */
+.methods{display:grid;gap:0;margin-top:26px;border-top:2px solid var(--ink)}
+.m{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.m h3{font-size:22px}
+.m .k{font-size:13.5px;font-weight:700;color:var(--mute);margin-bottom:4px}
+.m .ex{border-left:4px solid var(--acc);padding-left:14px}
+@media(max-width:820px){.m{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+/* checklist */
+.ck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px);align-items:start}
+.meter{margin-top:22px}
+.meter b{font-size:clamp(44px,6vw,64px);line-height:1;font-weight:800}
+.bar{height:14px;background:var(--bg);border:1px solid var(--line);border-radius:7px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+.grp h3{font-size:16px;margin:22px 0 6px;color:var(--mute)}
+.grp h3:first-child{margin-top:0}
+.grp label{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;min-height:44px;border-radius:6px;cursor:pointer;background:var(--bg);margin-bottom:6px;border:1px solid var(--line)}
+.grp input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--blue)}
+.grp label:has(input:checked) span{color:var(--mute);text-decoration:line-through}
+.reset{margin-top:16px;font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+@media(max-width:820px){.ck{grid-template-columns:minmax(0,1fr)}}
+
+/* principles */
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:30px}
+.pr div{border-top:6px solid var(--ink);padding-top:16px}
+.pr q{display:block;font-size:clamp(21px,2.4vw,26px);font-weight:800;line-height:1.3;quotes:none}
+.pr p{color:var(--mute);margin-top:12px}
+@media(max-width:820px){.pr{grid-template-columns:minmax(0,1fr)}}
+.closing{margin-top:clamp(36px,5vw,64px);background:var(--acc);color:#111;padding:clamp(22px,3vw,36px);border-radius:6px}
+.closing p{font-size:clamp(19px,2.2vw,24px);font-weight:700;line-height:1.45;max-width:46ch}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="in hero">
+  <div>
+   <p class="who">박형훈 · 경영학과 재학 · 분양대행사 CLK 현장 실무</p>
+   <h1><span>미분양을 본 날부터,</span><span>분양을 설계하는 사람으로</span></h1>
+   <p class="lead">학교에 다니며 분양 현장 안에서 직접 해 본 부동산 업계 취업 준비 방법이에요. 일반론보다 <mark>제가 실제로 거친 다섯 단계</mark>와, 그 과정에서 효과가 있었던 방법을 정리했습니다.</p>
+   <div class="facts">
+    <div><b>2곳</b><small>분양 현장 근무</small></div>
+    <div><b>5단계</b><small>현장에서 실무까지</small></div>
+    <div><b>3개</b><small>직접 배포한 웹 서비스</small></div>
+   </div>
+  </div>
+  <div class="art" aria-hidden="true">
+   <svg viewBox="0 0 640 440" role="img">
+    <defs>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+     <pattern id="win" width="18" height="16" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="10" height="7" fill="var(--win)"/></pattern>
+     <pattern id="winS" width="18" height="16" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="10" height="7" fill="var(--win)" opacity=".55"/></pattern>
+    </defs>
+    <rect width="640" height="440" fill="url(#sky)"/>
+    <circle cx="520" cy="78" r="34" fill="#fff3b0" opacity=".9"/>
+    <!-- far skyline -->
+    <g fill="var(--far)">
+     <rect x="10" y="170" width="46" height="200"/><rect x="62" y="140" width="40" height="230"/><rect x="108" y="190" width="54" height="180"/>
+     <rect x="400" y="150" width="44" height="220"/><rect x="450" y="185" width="56" height="185"/><rect x="560" y="160" width="46" height="210"/><rect x="610" y="200" width="40" height="170"/>
+    </g>
+    <!-- completed apartment towers -->
+    <g>
+     <rect x="160" y="120" width="86" height="262" fill="var(--mid)"/><rect x="226" y="120" width="20" height="262" fill="var(--midS)"/>
+     <rect x="166" y="134" width="56" height="240" fill="url(#win)"/>
+     <rect x="156" y="112" width="94" height="10" fill="var(--midS)"/>
+     <rect x="254" y="96" width="92" height="286" fill="var(--mid)"/><rect x="326" y="96" width="20" height="286" fill="var(--midS)"/>
+     <rect x="260" y="110" width="62" height="264" fill="url(#win)"/>
+     <rect x="250" y="88" width="100" height="10" fill="var(--midS)"/>
+    </g>
+    <text x="300" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">입주 단지</text>
+    <!-- under construction tower -->
+    <g stroke="var(--ink)" stroke-width="2" fill="none" opacity=".85">
+     <rect x="372" y="190" width="84" height="192"/>
+     <path d="M372 222h84M372 254h84M372 286h84M372 318h84M372 350h84M400 190v192M428 190v192"/>
+    </g>
+    <rect x="372" y="318" width="84" height="64" fill="var(--midS)"/>
+    <rect x="378" y="324" width="72" height="54" fill="url(#winS)"/>
+    <!-- crane -->
+    <g fill="var(--acc)" stroke="#8a6d00" stroke-width="1">
+     <rect x="476" y="96" width="12" height="286"/>
+     <rect x="380" y="90" width="210" height="10"/>
+     <rect x="470" y="70" width="24" height="22"/>
+     <rect x="560" y="100" width="22" height="18" fill="#6b6f78" stroke="none"/>
+    </g>
+    <path d="M482 70L380 90M482 70L590 90" stroke="#8a6d00" stroke-width="1.5"/>
+    <g stroke="#8a6d00" stroke-width="1"><path d="M476 110l12 14M488 110l-12 14M476 140l12 14M488 140l-12 14M476 170l12 14M488 170l-12 14M476 200l12 14M488 200l-12 14M476 230l12 14M488 230l-12 14M476 260l12 14M488 260l-12 14"/></g>
+    <line x1="410" y1="100" x2="410" y2="168" stroke="var(--ink)" stroke-width="1.5"/>
+    <rect x="398" y="168" width="24" height="12" fill="var(--blue)"/>
+    <text x="414" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)" dy="-20" dx="46">공사 중</text>
+    <!-- ground -->
+    <rect y="380" width="640" height="60" fill="var(--gnd)"/>
+    <!-- model house -->
+    <g>
+     <path d="M24 300h236l-14-22H38z" fill="var(--blue)"/>
+     <rect x="30" y="300" width="224" height="82" fill="var(--mid)"/>
+     <rect x="210" y="300" width="44" height="82" fill="var(--midS)"/>
+     <rect x="44" y="314" width="150" height="40" fill="url(#win)"/>
+     <rect x="104" y="354" width="40" height="28" fill="var(--ink)" opacity=".75"/>
+     <rect x="62" y="262" width="160" height="22" fill="var(--acc)"/>
+     <text x="142" y="278" text-anchor="middle" font-size="14" font-weight="800" fill="#111">견본주택 · 분양 중</text>
+     <line x1="18" y1="382" x2="18" y2="296" stroke="var(--ink)" stroke-width="2"/><path d="M18 296h18l-4 8 4 8H18z" fill="#e5322d"/>
+     <line x1="266" y1="382" x2="266" y2="296" stroke="var(--ink)" stroke-width="2"/><path d="M266 296h18l-4 8 4 8h-18z" fill="#e5322d"/>
+    </g>
+    <!-- people & path -->
+    <rect x="0" y="392" width="640" height="10" fill="var(--midS)"/>
+    <g fill="var(--ink)"><circle cx="300" cy="372" r="5"/><rect x="296" y="378" width="8" height="16" rx="3"/><circle cx="318" cy="374" r="4.5"/><rect x="314" y="379" width="8" height="15" rx="3"/></g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<nav aria-label="섹션"><div class="scroll">
+ <a href="#journey">나의 여정</a><a href="#map">업계 지도</a><a href="#methods">준비 방법 5가지</a><a href="#check">체크리스트</a><a href="#principles">나의 원칙</a>
+</div></nav>
+
+<section class="band con" id="journey">
+ <div class="in">
+  <h2>모델하우스 아르바이트에서 시작해 현장 실무까지, 다섯 단계</h2>
+  <p class="lead">한 번에 정해진 길은 아니었어요. 현장에서 궁금한 게 생겼고, 그 질문을 따라가다 보니 다음 단계가 열렸습니다.</p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band blue" id="map">
+ <div class="in">
+  <h2>부동산 업계는 한 회사가 아니라 한 줄의 흐름이에요</h2>
+  <p class="lead">아파트 한 단지는 땅을 사는 순간부터 입주까지 여러 회사의 손을 거쳐요. 어디에서 일하고 싶은지 정하는 게 취업 준비의 시작입니다. 노란 칸이 지금 제가 있는 자리예요.</p>
+  <div class="flow" id="flow"></div>
+ </div>
+</section>
+
+<section class="band" id="methods">
+ <div class="in">
+  <h2>제가 써 본 취업 준비 방법 5가지</h2>
+  <p class="lead">스펙 목록보다 "왜 이걸 했는지"가 설명되는 준비가 면접에서 힘이 됐어요.</p>
+  <div class="methods" id="mlist"></div>
+ </div>
+</section>
+
+<section class="band con" id="check">
+ <div class="in ck">
+  <div>
+   <h2>부동산 취업, 지금 할 일 체크리스트</h2>
+   <p class="lead">제 경험에서 뽑은 할 일이에요. 체크하면 이 기기에 저장됩니다.</p>
+   <div class="meter"><b id="pct">0%</b><div class="bar"><i id="fill"></i></div><p id="cnt" class="lead" style="margin-top:8px"></p></div>
+   <button class="reset" id="reset" type="button">체크 모두 지우기</button>
+  </div>
+  <div class="grp" id="grp"></div>
+ </div>
+</section>
+
+<section class="band" id="principles">
+ <div class="in">
+  <h2>준비하면서 생긴 나의 원칙 3가지</h2>
+  <div class="pr">
+   <div><q>숫자와 서류는 틀리지 않는다</q><p>계약 현황을 보고하기 전에 계약서, DB, 전날 보고와 한 번 더 대조했어요. 현장이 바뀌어도 이 원칙은 같았습니다. 취업 준비도 마찬가지로, 자소서의 숫자 하나까지 근거가 있어야 해요.</p></div>
+   <div><q>공부할 것이 생기면, 공부하는 도구부터 만든다</q><p>시공사 브랜드를 외워야 했을 때 퀴즈 대시보드를 만들었어요. 외울 것을 매일 여는 도구로 바꾸니 꾸준히 할 수 있었고, 그 도구가 그대로 포트폴리오가 됐습니다.</p></div>
+   <div><q>AI가 속도를 높여도, 근거 판단은 사람의 몫</q><p>AI로 분양 수주 자료를 만들어 봤지만, 분양가 같은 판단은 실거래 데이터와 임장으로 직접 검증했어요. 도구를 잘 쓰는 것과 판단을 맡기는 건 다른 일입니다.</p></div>
+  </div>
+  <div class="closing"><p>취업 준비는 회사에 들어가기 위한 시험공부가 아니었어요. 현장에서 생긴 질문 하나를 끝까지 따라가 결과물로 남기는 것, 그게 제가 찾은 가장 확실한 준비 방법입니다.</p></div>
+ </div>
+</section>
+
+<footer class="band"><div class="in">과제 주제: 취업 준비 방법 · 박형훈 · 내용은 본인 포트폴리오(2026.12)를 바탕으로 정리했어요.</div></footer>
+
+<script>
+{
+const steps=[
+ {w:"계기",d:"여름방학",t:"대전 하늘채 루시에르 모델하우스 아르바이트",p:"준공한 뒤에도 남아 있는 미분양 세대를 가까이서 봤어요. '왜 생기고, 어떻게 풀까'가 궁금해져서 분양을 공부하기 시작했습니다.",h:"관심 분야는 책상보다 현장에서 먼저 찾는다. 단기 아르바이트도 업계 입문이 될 수 있다."},
+ {w:"데이터 감각",d:"재학 중",t:"창업경진대회 입상 · GA4 자격 취득",p:"여러 판매 채널을 동시에 운영하다 성과가 안 나서, GA4로 채널별 이탈률과 체류시간을 비교했어요. 가장 반응이 좋은 인스타그램에 집중해 구매 전환율을 올렸습니다.",h:"부동산 업계와 직접 관련이 없어 보이는 경험도 '데이터로 판단한 경험'으로 연결하면 무기가 된다."},
+ {w:"업계 교육",d:"2026",t:"부동산마케팅협회 매력일자리 인턴십 최종 합격",p:"AI 활용, 제안서와 보고서 작성, 데이터 분석을 교육받았어요. 교육생들이 자료를 모바일로 찾을 수 있게 협회 정보 웹앱도 직접 만들어 배포했습니다.",h:"업계 협회나 공공 일자리 프로그램을 찾아본다. 교육을 듣는 데서 끝내지 말고 결과물 하나를 남긴다."},
+ {w:"첫 현장",d:"2026.06~",t:"분양대행사 CLK 입사 · 포레나더샵 인천시청역",p:"2,568세대 대단지 견본주택에서 계약과 옵션 데이터, 계약축하금 서류를 맡았어요. 매일 계약 현황을 본사와 시공사에 보고했습니다.",h:"신입에게 맡겨지는 일은 대부분 숫자와 서류다. 정확성으로 신뢰를 얻는 것이 첫 번째 경력이 된다."},
+ {w:"지금",d:"현재",t:"남판교 더힐 견본주택 (분양형 시니어하우스 892세대)",p:"홍보 현장의 고객 반응을 매일 양식으로 정리하고, 국토부 실거래가로 인근 9개 단지의 주간 시세를 비교하는 체계를 만들었어요.",h:"시킨 일에 더해 '더 나은 방식'을 하나씩 만든다. 그게 그대로 포트폴리오의 핵심 페이지가 된다.",now:1}
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step${s.now?' now':''}"><div class="when">${s.w}<small>${s.d}</small></div><div><h3>${s.t}</h3><p>${s.p}</p></div><div class="how"><em>여기서 배운 준비 방법</em><p>${s.h}</p></div></div>`).join('');
+
+const roles=[
+ {s:"땅 · 인허가",n:"시행사(디벨로퍼)",p:"땅을 사고 사업성을 검토해 인허가와 자금 조달까지 총괄하는, 사업의 주인이에요.",f:"숫자 감각, 사업성 분석, 법규 이해",r:"엑셀 사업수지, 부동산 개발 관련 교육·자격"},
+ {s:"자금",n:"신탁사 · 금융사",p:"PF 대출로 사업비를 빌려주고, 사업 자금이 제대로 쓰이는지 관리해요.",f:"금융 지식, 리스크 판단, 꼼꼼함",r:"금융·재무 기초, 부동산 금융 용어"},
+ {s:"건설",n:"시공사(건설사)",p:"설계대로 건물을 짓고 준공까지 책임져요. 아파트 브랜드를 가진 곳이 많아요.",f:"공정 관리, 현장 적응력",r:"건축·토목 전공이나 기사 자격 (기술직)"},
+ {s:"분양",n:"분양대행사",p:"분양가 전략, 홍보, 견본주택 운영, 상담과 계약 관리까지 '파는 일'을 맡아요.",f:"시장 분석, 고객 응대, 데이터 정리",r:"견본주택 아르바이트, 시세·청약 공부",me:1},
+ {s:"입주 · 운영",n:"관리 · 운영사",p:"입주 뒤 단지를 관리해요. 시니어하우스는 운영사가 생활 서비스까지 제공해요.",f:"서비스 마인드, 운영 관리",r:"주택관리 관련 자격, 서비스 경험"}
+];
+document.getElementById('flow').innerHTML=roles.map(r=>`<div class="role${r.me?' me':''}">${r.me?'<span class="tag">지금 내 자리</span>':''}<span class="st">${r.s}</span><h3>${r.n}</h3><p>${r.p}</p><dl><dt>필요한 역량</dt><dd>${r.f}</dd><dt>준비할 것</dt><dd>${r.r}</dd></dl></div>`).join('');
+
+const ms=[
+ {t:"현장에 먼저 들어가 보기",w:"견본주택 아르바이트, 홍보단, 현장 보조처럼 짧게라도 업계 안을 경험해요. 내가 이 일을 좋아하는지, 어떤 회사가 있는지 바로 보여요.",e:"대전 모델하우스 아르바이트에서 미분양을 보고 분양을 공부하기 시작했고, 이게 지원동기의 출발점이 됐어요."},
+ {t:"업계 지도부터 외우기",w:"시행·시공·분양대행·신탁의 차이, 주요 건설사와 아파트 브랜드, 청약·대출 제도를 정리해요. 면접에서 업계 이해도가 바로 드러나요.",e:"분양 실무 용어 100개, 시공능력평가 상위 건설사 50곳을 정리하고, 브랜드를 외우는 퀴즈 앱까지 만들었어요."},
+ {t:"데이터를 다루는 도구 하나 익히기",w:"엑셀, GA4, 공공데이터처럼 숫자를 다루는 도구 하나를 제대로 익혀요. 분양 업무 대부분이 숫자와 서류예요.",e:"GA4 자격을 따고, 국토부 실거래가 데이터로 9개 단지 시세 비교 체계를 만들었어요."},
+ {t:"업계 교육·인턴 프로그램 찾기",w:"협회나 공공 일자리 사업에서 업계 교육과 인턴을 연결해 주는 프로그램을 찾아 지원해요. 현직자와 연결되는 통로이기도 해요.",e:"부동산마케팅협회 매력일자리 인턴십에 최종 합격해 AI·제안서·보고서 교육을 받았어요."},
+ {t:"모든 경험을 결과물로 남기기",w:"했던 일을 '양식, 보고서, 대시보드, 웹사이트'처럼 보여줄 수 있는 형태로 남겨요. 포트폴리오가 자소서의 근거가 돼요.",e:"현장 문서 양식 6종, 부동산 배포자료 22장, 웹 서비스 3개를 만들어 18장짜리 포트폴리오로 정리했어요."}
+];
+document.getElementById('mlist').innerHTML=ms.map(m=>`<div class="m"><h3>${m.t}</h3><div><p class="k">어떻게</p><p>${m.w}</p></div><div class="ex"><p class="k">내 경우</p><p>${m.e}</p></div></div>`).join('');
+
+const groups=[
+ {g:"이번 주",i:["관심 있는 업계 칸(시행·시공·분양대행·신탁·운영) 하나 고르기","그 분야 회사 3곳 찾아 최근 사업지·분양 현장 적어 보기","청약홈에서 분양 중인 단지 모집공고 하나 끝까지 읽기"]},
+ {g:"한 달 안에",i:["견본주택·홍보단 아르바이트나 현장 견학 지원하기","관심 지역 아파트 실거래가를 국토부 데이터로 찾아 비교해 보기","주요 건설사와 아파트 브랜드 30개 외우기","엑셀 또는 GA4 같은 데이터 도구 하나 공부 시작하기"]},
+ {g:"지원하기 전",i:["업계 교육·인턴 프로그램(협회, 공공 일자리 사업) 찾아 지원하기","했던 경험을 결과물 형태로 정리해 포트폴리오 만들기","자소서 경험마다 숫자와 근거 넣기","지원 회사의 최근 분양 현장 하나를 직접 임장하고 정리하기"]}
+];
+const KEY='jobprep-check-v1';
+let saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const grp=document.getElementById('grp');
+grp.innerHTML=groups.map((g,gi)=>`<h3>${g.g}</h3>`+g.i.map((t,ii)=>{const id=`c${gi}-${ii}`;return `<label for="${id}"><input type="checkbox" id="${id}"${saved[id]?' checked':''}><span>${t}</span></label>`}).join('')).join('');
+const boxes=[...grp.querySelectorAll('input')];
+const pct=document.getElementById('pct'),fill=document.getElementById('fill'),cnt=document.getElementById('cnt');
+function upd(){const n=boxes.filter(b=>b.checked).length;const p=Math.round(n/boxes.length*100);pct.textContent=p+'%';fill.style.width=p+'%';cnt.textContent=`${boxes.length}개 중 ${n}개 완료`;}
+function save(){const o={};boxes.forEach(b=>{if(b.checked)o[b.id]=1});try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+grp.addEventListener('change',()=>{upd();save()});
+document.getElementById('reset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);upd();save()});
+upd();
+}
+</script>
+</body>
+</html>
