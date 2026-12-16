@@ -334,12 +334,12 @@ const steps=[
  {w:"데이터 감각",d:"재학 중",t:"창업경진대회 입상 · GA4 자격 취득",p:"여러 판매 채널을 동시에 운영하다 성과가 안 나서, GA4로 채널별 이탈률과 체류시간을 비교했어요. 반응이 가장 좋은 인스타그램에 집중해 구매 전환율을 올렸습니다.",h:"부동산과 상관없어 보이는 경험도, 데이터를 보고 판단한 과정을 설명하면 지원 직무와 연결할 수 있다.",m:`<div class="media quote"><q>GA4 · 채널 분석</q><small>이탈률과 체류시간을 비교해 판매 채널 하나에 집중</small></div>`},
  {w:"업계 교육",d:"2026",t:"부동산마케팅협회 매력일자리 인턴십 최종 합격",p:"AI 활용, 제안서와 보고서 작성, 데이터 분석을 교육받았어요. 교육생들이 자료를 모바일로 찾을 수 있게 협회 정보 웹앱도 혼자 만들어 배포했습니다.",h:"업계 협회나 공공 일자리 프로그램을 찾아본다. 교육을 듣는 데서 끝내지 말고 결과물 하나를 남긴다.",m:`<div class="media phone"><img src="img/app1.jpg" alt="협회 교육생 정보 웹앱 화면" width="307" height="612" loading="lazy"></div>`},
  {w:"첫 현장",d:"2026.06 ~",t:"분양대행사 CLK 입사 · 포레나더샵 인천시청역",p:"2,568세대 대단지 견본주택에서 계약과 옵션 데이터, 계약축하금 서류를 맡았어요. 매일 계약 현황을 본사와 시공사에 보고했습니다.",h:"신입이 맡는 일은 대부분 숫자와 서류다. 실수 없이 처리하는 것부터 인정받는다.",m:`<div class="media pair"><img src="img/mh-lounge.jpg" alt="포레나더샵 인천시청역 견본주택 상담 라운지" width="1200" height="900" loading="lazy"><img src="img/mh-kitchen.jpg" alt="포레나더샵 인천시청역 견본주택 59B 주방" width="1200" height="900" loading="lazy"></div>`},
- {w:"지금",d:"현재",t:"남판교 더힐 견본주택 · 분양형 시니어하우스 892세대",p:"홍보 현장의 고객 반응을 매일 양식으로 정리하고, 부동산 배포자료 22장을 만들었어요. 국토부 실거래가로 인근 9개 단지의 주간 시세를 비교하는 체계도 만들었습니다.",h:"맡은 일 말고도 직접 개선한 것이 있으면, 포트폴리오에 쓸 내용이 생긴다.",m:`<div class="media pair"><img src="img/nph-mh.jpg" alt="남판교 더힐 견본주택 외관" width="1000" height="1340" loading="lazy" style="object-position:50% 70%"><img src="img/brochure.jpg" alt="남판교 더힐 부동산 배포자료 표지" width="809" height="574" loading="lazy" style="object-position:22% 50%"></div>`,now:1}
+ {w:"지금",d:"현재",t:"남판교 더힐 견본주택 · 분양형 시니어하우스 892세대",p:"사전 홍보 단계에서 홍보단과 상담사의 업무일지를 매일 모아 고객 반응을 정리하고, 사업설명회 예약을 운영했어요. 중개사무소에 나가는 단지 소개 자료는 구성부터 디자인까지 맡았고, 국토부 실거래가를 자동으로 모아 인근 9개 단지 시세를 매주 비교하는 체계를 만들어 분양가 논의 자료로 쓰고 있습니다.",h:"맡은 일 말고도 직접 개선한 것이 있으면, 포트폴리오에 쓸 내용이 생긴다.",m:`<div class="media pair"><img src="img/nph-mh.jpg" alt="남판교 더힐 견본주택 외관" width="1000" height="1340" loading="lazy" style="object-position:50% 70%"><img src="img/brochure.jpg" alt="남판교 더힐 부동산 배포자료 표지" width="809" height="574" loading="lazy" style="object-position:22% 50%"></div>`,now:1}
 ];
 document.getElementById('steps').innerHTML=steps.map((s,i)=>`<article class="st rv${s.now?' now':''}"><div><div class="n"><i>${i+1}</i>${s.w} · ${s.d}</div><h3>${s.t}</h3><p class="d">${s.p}</p><div class="learn"><b>해 보고 알게 된 점</b><p>${s.h}</p></div></div>${s.m}</article>`).join('');
 
 const gal=[
- {i:"brochure-map",t:"부동산 배포자료 · 입지 장표",d:"중개사무소가 바로 설명할 수 있게 만든 22장 단지 소개 자료"},
+ {i:"brochure-map",t:"부동산 배포자료 · 입지 장표",d:"중개사무소 배포용 단지 소개 자료 · 구성과 디자인 담당"},
  {i:"dashboard",t:"인근 9개 단지 시세 대시보드",d:"국토부 실거래가를 자동 수집해 매주 같은 잣대로 비교"},
  {i:"quiz",t:"시공사 브랜드 학습 대시보드",d:"도급순위 100위권 시공사 브랜드를 외우는 퀴즈 앱"},
  {i:"web",t:"분양대행사 홈페이지 리디자인",d:"분양 실적 145건을 유형별로 찾는 실적 아카이브"},
@@ -366,7 +366,7 @@ const ms=[
  {t:"업계 지도부터 외우기",i:"quiz",w:"시행·시공·분양대행·신탁의 차이, 주요 건설사와 브랜드, 청약·대출 제도를 정리해요.",e:"용어 100개, 건설사 50곳을 정리하고 브랜드 퀴즈 앱까지 만들었어요.",c:"w"},
  {t:"데이터 도구 하나 익히기",i:"dashboard",w:"엑셀, GA4, 공공데이터처럼 숫자를 다루는 도구 하나를 제대로 익혀요.",e:"GA4 자격을 따고, 실거래가로 9개 단지 시세 체계를 만들었어요."},
  {t:"업계 교육·인턴 찾기",i:"app2",w:"협회나 공공 일자리 사업의 업계 교육·인턴 프로그램에 지원해요. 현직자와 연결되는 통로예요.",e:"부동산마케팅협회 매력일자리 인턴십에 최종 합격했어요."},
- {t:"경험을 결과물로 남기기",i:"brochure-map",w:"했던 일을 양식, 보고서, 대시보드, 웹사이트처럼 보여줄 수 있게 남겨요.",e:"현장 양식 6종, 배포자료 22장, 웹 서비스 3개를 포트폴리오로 정리했어요."}
+ {t:"경험을 결과물로 남기기",i:"brochure-map",w:"했던 일을 양식, 보고서, 대시보드, 웹사이트처럼 보여줄 수 있게 남겨요.",e:"현장 문서 양식, 부동산 배포자료, 시세 대시보드, 웹 서비스를 포트폴리오로 정리했어요."}
 ];
 document.getElementById('bento').innerHTML=ms.map((m,i)=>`<article class="mc rv ${m.c||''}"><div class="ph"><img src="img/${m.i}.jpg" alt="" loading="lazy"></div><div class="tx"><span class="num">방법 ${i+1}</span><h3>${m.t}</h3><p>${m.w}</p><p class="my"><b>내 경우</b>${m.e}</p></div></article>`).join('');
 
