@@ -4,13 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>부동산 취업 준비 기록</title>
-<meta name="claude:search" content="부동산 분양 업계 취업 준비 방법을 한 대학생의 실제 여정으로 정리한 반응형 포트폴리오 웹페이지. 견본주택 사진과 큰 제목, 다섯 단계 여정, 업계 지도, 현장 작업물 갤러리, 준비 방법 5가지, 진행률이 저장되는 체크리스트, 나의 원칙을 담았다.">
+<meta name="claude:search" content="부동산 분양 업계 취업 준비 방법을 한 대학생의 실제 여정으로 정리한 반응형 포트폴리오 웹페이지. 큰 제목과 다섯 단계 요약, 다섯 단계 여정, 업계 지도, 현장 작업물 갤러리, 준비 방법 5가지, 진행률이 저장되는 체크리스트, 나의 원칙을 담았다.">
 <meta name="description" content="경영학과 재학 중 분양대행사에서 일하며 해 본 부동산 업계 취업 준비 방법.">
 <meta property="og:title" content="부동산 취업 준비 기록">
 <meta property="og:description" content="경영학과 재학 중 분양대행사에서 일하며 해 본 부동산 업계 취업 준비 방법.">
 <meta property="og:image" content="img/nph-mh.jpg">
 <meta name="theme-color" content="#0e1012">
-<link rel="preload" as="image" href="img/nph-mh.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{color-scheme:light dark;
@@ -59,11 +58,16 @@ a{color:inherit}
 
 /* hero */
 .hero{background:var(--dark);color:#fff;padding:calc(64px + env(safe-area-inset-top)) var(--gut) clamp(28px,4vw,56px)}
-.hero .grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:end;min-height:min(860px,calc(100svh - 64px - clamp(28px,4vw,56px)))}
+.hero .grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,6vw,96px);align-items:end;min-height:min(760px,calc(100svh - 64px - clamp(28px,4vw,56px)))}
 .hero .txt{padding-block:clamp(24px,4vw,48px) 0}
-.hero figure{margin:0;position:relative;height:100%;min-height:520px;border-radius:18px;overflow:hidden;background:#1a1d22;align-self:stretch;margin-top:clamp(12px,2vw,24px)}
-.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
-.hero figcaption{position:absolute;left:14px;bottom:14px;font-size:13px;font-weight:550;color:#fff;background:rgba(10,12,16,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:6px 12px;border-radius:999px}
+.mini{list-style:none;margin:0;padding:0;align-self:end;border-top:1px solid rgba(255,255,255,.16)}
+.mini li{border-bottom:1px solid rgba(255,255,255,.16)}
+.mini a{display:flex;align-items:center;gap:18px;padding:18px 4px;text-decoration:none;color:#fff;transition:padding .25s}
+.mini a:hover{padding-left:12px}
+.mini i{font-style:normal;flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.3);font-size:14px;font-weight:700;color:rgba(255,255,255,.8)}
+.mini .now i{background:#8ea3ff;border-color:#8ea3ff;color:#0e1012}
+.mini span{font-size:16px;font-weight:600;letter-spacing:-.01em}
+.mini b{display:block;font-size:13px;font-weight:600;color:rgba(255,255,255,.5);margin-bottom:2px}
 .hero .who{font-size:15px;font-weight:550;color:rgba(255,255,255,.7);margin-bottom:22px;display:flex;flex-wrap:wrap;gap:6px 14px}
 .hero .who span+span::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:currentColor;vertical-align:middle;margin-right:14px}
 .hero h1{font-size:clamp(38px,5.6vw,76px);font-weight:800;letter-spacing:-.04em;line-height:1.12}
@@ -74,7 +78,7 @@ a{color:inherit}
 .stats small{font-size:13.5px;color:rgba(255,255,255,.6);white-space:nowrap}
 @media(max-width:860px){
  .hero .grid{grid-template-columns:minmax(0,1fr);min-height:0;gap:8px}
- .hero figure{order:-1;min-height:0;height:min(58svh,480px);margin-top:12px}
+ .mini{margin-top:36px}
  .hero .txt{padding-top:20px}
 }
 @media(max-width:600px){.hero .who{flex-direction:column;gap:2px}.hero .who span+span::before{display:none}.stats{justify-content:space-between}}
@@ -209,7 +213,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 .no-js .rv{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.mc .ph img,.meter .tr i{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mini a{transition:none}.rv{opacity:1;transform:none;transition:none}.mc .ph img,.meter .tr i{transition:none}}
 </style>
 </head>
 <body class="no-js">
@@ -236,7 +240,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div><b>3개</b><small>배포한 웹 서비스</small></div>
    </div>
   </div>
-  <figure><img src="img/nph-mh.jpg" alt="남판교 더힐 견본주택 외관" width="1000" height="1340" fetchpriority="high"><figcaption>남판교 더힐 견본주택 · 현재 근무 현장</figcaption></figure>
+  <ol class="mini" aria-label="준비 과정 요약">
+   <li><a href="#journey"><i>1</i><span><b>계기</b>모델하우스 아르바이트</span></a></li>
+   <li><a href="#journey"><i>2</i><span><b>데이터 감각</b>GA4 자격 · 창업경진대회 입상</span></a></li>
+   <li><a href="#journey"><i>3</i><span><b>업계 교육</b>부동산마케팅협회 매력일자리 인턴십</span></a></li>
+   <li><a href="#journey"><i>4</i><span><b>첫 현장</b>분양대행사 CLK · 포레나더샵 인천시청역</span></a></li>
+   <li class="now"><a href="#journey"><i>5</i><span><b>지금</b>남판교 더힐 견본주택</span></a></li>
+  </ol>
  </div>
 </section>
 
