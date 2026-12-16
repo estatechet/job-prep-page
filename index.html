@@ -23,8 +23,9 @@
 html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
-h1,h2,h3{margin:0;letter-spacing:-.035em;line-height:1.12}
-h2{font-size:clamp(30px,4.2vw,50px);font-weight:750}
+h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.22;text-wrap:balance}
+p,dd,figcaption span{text-wrap:pretty}
+h2{font-size:clamp(28px,3.8vw,46px);font-weight:750}
 h3{font-size:clamp(19px,1.6vw,22px);font-weight:700;letter-spacing:-.02em;line-height:1.35}
 p{margin:0}
 a{color:inherit}
@@ -64,7 +65,7 @@ a{color:inherit}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(40px,7vw,88px)}
 .hero .who{font-size:15px;font-weight:550;color:rgba(255,255,255,.8);margin-bottom:20px;display:flex;flex-wrap:wrap;gap:6px 14px}
 .hero .who span+span::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:currentColor;vertical-align:middle;margin-right:14px}
-.hero h1{font-size:clamp(40px,7.4vw,96px);font-weight:800;letter-spacing:-.05em;line-height:1.02;max-width:13ch}
+.hero h1{font-size:clamp(38px,7vw,88px);font-weight:800;letter-spacing:-.04em;line-height:1.1;max-width:14ch}
 .hero h1 em{font-style:normal;color:rgba(255,255,255,.66)}
 .hero h1,.hero .row p{text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px;margin-top:clamp(28px,4vw,48px);padding-top:28px;border-top:1px solid rgba(255,255,255,.22)}
@@ -76,14 +77,11 @@ a{color:inherit}
 .cap{position:absolute;right:var(--gut);top:calc(84px + env(safe-area-inset-top));z-index:1;font-size:13px;color:rgba(255,255,255,.7)}
 
 /* intro */
-.intro{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
-.intro figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
-.intro figure img{width:100%;height:100%;object-fit:cover}
-.intro .big{font-size:clamp(24px,2.7vw,34px);font-weight:650;letter-spacing:-.035em;line-height:1.42}
+.intro{max-width:860px}
+.intro .big{font-size:clamp(22px,2.5vw,31px);font-weight:650;letter-spacing:-.025em;line-height:1.5;text-wrap:balance}
 .intro .big strong{font-weight:800;color:var(--acc)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
 .chips span{font-size:14px;font-weight:550;padding:8px 14px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
-@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}.intro figure{max-width:340px;aspect-ratio:1}}
 
 /* journey */
 .journey{background:var(--soft)}
@@ -92,11 +90,11 @@ a{color:inherit}
 .st .n{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:650;color:var(--mute);margin-bottom:18px}
 .st .n i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:14px;font-weight:750}
 .st.now .n i{background:var(--acc);color:#fff}
-.st h3{font-size:clamp(21px,2vw,27px);letter-spacing:-.035em}
+.st h3{font-size:clamp(21px,2vw,26px);letter-spacing:-.025em}
 .st p.d{color:var(--mute);margin-top:12px}
 .st .learn{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
 .st .learn b{display:block;font-size:13.5px;color:var(--acc);font-weight:650;margin-bottom:6px}
-.st .learn p{font-weight:600;letter-spacing:-.015em}
+.st .learn p{font-weight:600;letter-spacing:-.01em;line-height:1.65}
 .media{border-radius:var(--r);overflow:hidden;background:var(--soft);height:100%;min-height:240px;display:grid}
 .media img{width:100%;height:100%;object-fit:cover}
 .media.trio{grid-template-columns:1.4fr 1fr .75fr;gap:8px;background:transparent;align-items:center}
@@ -106,8 +104,8 @@ a{color:inherit}
 .media.phone{background:linear-gradient(135deg,#dfe6ff,#f3f0ea);place-items:center;padding:24px 0}
 .media.phone img{width:auto;height:auto;max-height:340px;border-radius:18px;box-shadow:0 18px 40px rgba(20,30,80,.22)}
 .quote{background:var(--dark);color:var(--on);display:grid;align-content:center;padding:clamp(24px,3vw,40px)}
-.quote q{font-size:clamp(26px,3vw,38px);font-weight:700;letter-spacing:-.035em;line-height:1.38;quotes:none}
-.quote small{display:block;margin-top:14px;color:#9aa0aa;font-size:14px}
+.quote q{font-size:clamp(24px,2.6vw,34px);font-weight:750;letter-spacing:-.03em;line-height:1.3;quotes:none;text-wrap:balance}
+.quote small{display:block;margin-top:14px;color:#9aa0aa;font-size:14.5px;line-height:1.6;max-width:30ch}
 .st:nth-child(even) .media{order:-1}
 @media(max-width:860px){.st{grid-template-columns:minmax(0,1fr)}.st .media,.st:nth-child(even) .media{order:-1;min-height:200px}.media.phone img{max-height:300px}}
 
@@ -158,9 +156,9 @@ a{color:inherit}
 .mc .ph{aspect-ratio:16/10;background:var(--soft);overflow:hidden}
 .mc .ph img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s}
 .mc:hover .ph img{transform:scale(1.03)}
-.mc .tx{padding:clamp(20px,2.2vw,28px);display:flex;flex-direction:column;gap:12px;flex:1}
+.mc .tx{padding:clamp(22px,2.4vw,30px);display:flex;flex-direction:column;gap:14px;flex:1}
 .mc .num{font-size:13.5px;font-weight:650;color:var(--acc)}
-.mc p{color:var(--mute);font-size:15.5px}
+.mc p{color:var(--mute);font-size:15.5px;line-height:1.75}
 .mc .my{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-size:15px}
 .mc .my b{font-weight:650;margin-right:6px}
 @media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.mc,.mc.w{grid-column:span 1}.mc:last-child{grid-column:span 2}}
@@ -189,17 +187,17 @@ a{color:inherit}
 
 /* principles */
 .pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,20px)}
-.pr article{border-radius:calc(var(--r) + 6px);padding:clamp(24px,2.6vw,36px);background:var(--soft);display:flex;flex-direction:column;gap:18px}
+.pr article{border-radius:calc(var(--r) + 6px);padding:clamp(28px,3vw,40px);background:var(--soft);display:flex;flex-direction:column;gap:28px;min-height:280px}
 .pr article:first-child{background:var(--acc);color:#fff}
 .pr article:first-child p{color:rgba(255,255,255,.85)}
-.pr q{font-size:clamp(22px,2.2vw,28px);font-weight:750;letter-spacing:-.04em;line-height:1.3;quotes:none}
-.pr p{color:var(--mute);font-size:15.5px;margin-top:auto}
-@media(max-width:860px){.pr{grid-template-columns:minmax(0,1fr)}}
+.pr q{font-size:clamp(21px,2vw,26px);font-weight:750;letter-spacing:-.025em;line-height:1.42;quotes:none;text-wrap:balance}
+.pr p{color:var(--mute);font-size:15.5px;line-height:1.75;margin-top:auto}
+@media(max-width:860px){.pr{grid-template-columns:minmax(0,1fr)}.pr article{min-height:0;gap:16px}}
 .end{position:relative;color:#fff;background:var(--dark);overflow:hidden}
 .end img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
 .end::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,14,.9),rgba(8,10,14,.4))}
 .end .wrap{position:relative;z-index:1}
-.end p{font-size:clamp(21px,2.6vw,32px);font-weight:650;letter-spacing:-.04em;line-height:1.45;max-width:32ch}
+.end p{font-size:clamp(20px,2.4vw,30px);font-weight:650;letter-spacing:-.025em;line-height:1.55;max-width:34ch;text-wrap:balance}
 .end small{display:block;margin-top:28px;color:rgba(255,255,255,.65);font-size:14.5px}
 footer{padding-block:36px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -228,7 +226,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
  <span class="cap">남판교 더힐 조감도 · 현재 근무 현장</span>
  <div class="wrap">
   <p class="who"><span>강원대학교 경영학과 재학</span><span>분양대행사 CLK 현장 실무</span></p>
-  <h1>부동산 업계 취업 준비, <em>제가 해 본 방법</em></h1>
+  <h1>부동산 업계 취업 준비,<br><em>제가 해&nbsp;본 방법</em></h1>
   <div class="row">
    <p>경영학과에 다니면서 분양대행사에서 일하며 해 본 취업 준비를 정리했습니다. 실제로 거친 순서와, 해 보니 도움이 된 방법 위주입니다.</p>
    <div class="stats">
@@ -242,7 +240,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section class="sec">
  <div class="wrap intro">
-  <figure class="rv"><img src="img/profile.jpg" alt="박형훈 프로필 사진" width="497" height="580" loading="lazy"></figure>
   <div class="rv">
    <span class="kick">들어가며</span>
    <p class="big">전공은 경영학이고, 부동산은 <strong>모델하우스 아르바이트</strong>로 처음 접했습니다. 지금은 분양대행사 CLK에서 <strong>견본주택 실무</strong>를 하고 있습니다.</p>
@@ -283,7 +280,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="sec" id="methods">
  <div class="wrap">
   <div class="head rv">
-   <div><span class="kick">준비 방법</span><h2>제가 써 본 취업 준비 방법 5가지</h2></div>
+   <div><span class="kick">준비 방법</span><h2>제가 써&nbsp;본 취업 준비 방법 5가지</h2></div>
    <p class="sub">해 보니 실제로 도움이 됐던 것 위주로 적었습니다.</p>
   </div>
   <div class="bento" id="bento"></div>
@@ -309,9 +306,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
    <div><span class="kick">나의 원칙</span><h2>일하면서 정한 원칙 3가지</h2></div>
   </div>
   <div class="pr">
-   <article class="rv"><q>보고 전에는 원본과 한 번 더 대조한다</q><p>계약 현황을 보고하기 전에 계약서, DB, 전날 보고를 다시 맞춰 봤습니다. 자소서에 쓰는 숫자도 같은 방식으로 확인합니다.</p></article>
-   <article class="rv"><q>외울 게 많으면 도구로 만든다</q><p>시공사 브랜드를 외워야 해서 퀴즈 앱을 만들었습니다. 매일 열어 보게 돼서 꾸준히 할 수 있었고, 포트폴리오에도 넣었습니다.</p></article>
-   <article class="rv"><q>AI 결과는 데이터와 현장으로 확인한다</q><p>AI로 분양 수주 자료를 만들어 봤지만, 분양가 같은 숫자는 실거래 데이터와 임장으로 다시 확인했습니다.</p></article>
+   <article class="rv"><q>보고 전에는 원본과<br>한&nbsp;번 더 대조한다</q><p>계약 현황을 보고하기 전에 계약서, DB, 전날 보고를 다시 맞춰 봤습니다. 자소서에 쓰는 숫자도 같은 방식으로 확인합니다.</p></article>
+   <article class="rv"><q>외울 게 많으면<br>도구로 만든다</q><p>시공사 브랜드를 외워야 해서 퀴즈 앱을 만들었습니다. 매일 열어 보게 돼서 꾸준히 할 수 있었고, 포트폴리오에도 넣었습니다.</p></article>
+   <article class="rv"><q>AI 결과는 데이터와<br>현장으로 확인한다</q><p>AI로 분양 수주 자료를 만들어 봤지만, 분양가 같은 숫자는 실거래 데이터와 임장으로 다시 확인했습니다.</p></article>
   </div>
  </div>
 </section>
@@ -334,7 +331,7 @@ const steps=[
  {w:"계기",d:"여름방학",t:"대전 하늘채 루시에르 모델하우스 아르바이트",p:"준공한 뒤에도 남아 있는 미분양 세대를 가까이서 봤어요. '왜 생기고, 어떻게 풀까'가 궁금해져서 분양을 공부하기 시작했습니다.",h:"짧은 아르바이트라도 현장을 직접 보면 관심 분야를 정하는 데 도움이 된다.",m:`<div class="media quote"><q>준공 후 미분양</q><small>아르바이트하면서 처음 본 문제. 이후 분양 공부를 시작한 계기</small></div>`},
  {w:"데이터 감각",d:"재학 중",t:"창업경진대회 입상 · GA4 자격 취득",p:"여러 판매 채널을 동시에 운영하다 성과가 안 나서, GA4로 채널별 이탈률과 체류시간을 비교했어요. 반응이 가장 좋은 인스타그램에 집중해 구매 전환율을 올렸습니다.",h:"부동산과 상관없어 보이는 경험도, 데이터를 보고 판단한 과정을 설명하면 지원 직무와 연결할 수 있다.",m:`<div class="media quote"><q>GA4 · 채널 분석</q><small>이탈률과 체류시간을 비교해 판매 채널 하나에 집중</small></div>`},
  {w:"업계 교육",d:"2026",t:"부동산마케팅협회 매력일자리 인턴십 최종 합격",p:"AI 활용, 제안서와 보고서 작성, 데이터 분석을 교육받았어요. 교육생들이 자료를 모바일로 찾을 수 있게 협회 정보 웹앱도 혼자 만들어 배포했습니다.",h:"업계 협회나 공공 일자리 프로그램을 찾아본다. 교육을 듣는 데서 끝내지 말고 결과물 하나를 남긴다.",m:`<div class="media phone"><img src="img/app1.jpg" alt="협회 교육생 정보 웹앱 화면" width="307" height="612" loading="lazy"></div>`},
- {w:"첫 현장",d:"2026.06 ~",t:"분양대행사 CLK 입사 · 포레나더샵 인천시청역",p:"2,568세대 대단지 견본주택에서 계약과 옵션 데이터, 계약축하금 서류를 맡았어요. 매일 계약 현황을 본사와 시공사에 보고하고, 현장 안내문도 직접 만들었습니다.",h:"신입이 맡는 일은 대부분 숫자와 서류다. 실수 없이 처리하는 것부터 인정받는다.",m:`<div class="media trio"><img src="img/sign1.jpg" alt="견본주택 안내문" width="493" height="340" loading="lazy"><img src="img/sign2.jpg" alt="회의 중 출입 제한 안내문" width="337" height="340" loading="lazy"><img src="img/sign3.jpg" alt="팝콘 판촉 안내문" width="235" height="340" loading="lazy"></div>`},
+ {w:"첫 현장",d:"2026.06 ~",t:"분양대행사 CLK 입사 · 포레나더샵 인천시청역",p:"2,568세대 대단지 견본주택에서 계약과 옵션 데이터, 계약축하금 서류를 맡았어요. 매일 계약 현황을 본사와 시공사에 보고했습니다.",h:"신입이 맡는 일은 대부분 숫자와 서류다. 실수 없이 처리하는 것부터 인정받는다.",m:`<div class="media quote"><q>2,568세대</q><small>대단지 견본주택에서 계약·옵션 데이터와 계약축하금 서류 담당</small></div>`},
  {w:"지금",d:"현재",t:"남판교 더힐 견본주택 · 분양형 시니어하우스 892세대",p:"홍보 현장의 고객 반응을 매일 양식으로 정리하고, 부동산 배포자료 22장을 만들었어요. 국토부 실거래가로 인근 9개 단지의 주간 시세를 비교하는 체계도 만들었습니다.",h:"맡은 일 말고도 직접 개선한 것이 있으면, 포트폴리오에 쓸 내용이 생긴다.",m:`<div class="media pair"><img src="img/seminar.jpg" alt="서초 홍보관 사업설명회 현장" width="809" height="440" loading="lazy"><img src="img/brochure.jpg" alt="남판교 더힐 부동산 배포자료 표지" width="809" height="574" loading="lazy"></div>`,now:1}
 ];
 document.getElementById('steps').innerHTML=steps.map((s,i)=>`<article class="st rv${s.now?' now':''}"><div><div class="n"><i>${i+1}</i>${s.w} · ${s.d}</div><h3>${s.t}</h3><p class="d">${s.p}</p><div class="learn"><b>해 보고 알게 된 점</b><p>${s.h}</p></div></div>${s.m}</article>`).join('');
@@ -345,8 +342,7 @@ const gal=[
  {i:"seminar",t:"서초 홍보관 사업설명회",d:"설명회 사전예약 양식 운영과 고객 반응 정리"},
  {i:"quiz",t:"시공사 브랜드 학습 대시보드",d:"도급순위 100위권 시공사 브랜드를 외우는 퀴즈 앱"},
  {i:"web",t:"분양대행사 홈페이지 리디자인",d:"분양 실적 145건을 유형별로 찾는 실적 아카이브"},
- {i:"app2",t:"협회 교육생 정보 허브",d:"시니어 교육생을 위한 큰 글씨 모바일 웹앱"},
- {i:"sign1",t:"견본주택 현장 출력물",d:"포레나더샵 인천시청역 안내문 · 경고문 제작"}
+ {i:"app2",t:"협회 교육생 정보 허브",d:"시니어 교육생을 위한 큰 글씨 모바일 웹앱"}
 ];
 const g=document.getElementById('gal');
 g.innerHTML=gal.map(x=>`<figure><div class="ph"><img src="img/${x.i}.jpg" alt="${x.t}" loading="lazy"></div><figcaption><b>${x.t}</b><span>${x.d}</span></figcaption></figure>`).join('');
